@@ -57,7 +57,7 @@ import {
 } from "@/lib/types";
 
 /** "Hasil cek mekanik" card on the cashier's nota. Hidden for now; set to true to bring it back. */
-const SHOW_CHECK_NOTES = true;
+const SHOW_CHECK_NOTES = false;
 
 const FLOW: WoStatus[] = [
   "cek",
