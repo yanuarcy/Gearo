@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111315">
+<title>Tidak ada koneksi</title>
+<style>
+  *{box-sizing:border-box}
+  html,body{margin:0;min-height:100%;background:#111315;color:#f3f2ee;font-family:Barlow,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  main{min-height:100dvh;display:flex;flex-direction:column;justify-content:center;gap:18px;max-width:420px;margin:0 auto;padding:28px 22px}
+  img{width:56px;height:56px;border-radius:15px}
+  h1{margin:0;font-size:34px;line-height:1.05;font-weight:700;letter-spacing:.01em}
+  p{margin:0;font-size:16px;line-height:1.5;color:#c9ccd1}
+  .note{border:1px solid #2c3035;border-radius:14px;padding:12px 14px;font-size:14px;color:#b5b9bf}
+  button{min-height:48px;border:0;border-radius:14px;background:#f5c400;color:#16181b;font:inherit;font-weight:700;font-size:16px;padding:0 20px;cursor:pointer;align-self:flex-start}
+  button:focus-visible{outline:2px solid #f3f2ee;outline-offset:3px}
+</style>
+</head>
+<body>
+<main>
+  <img src="/icons/icon-192.png" alt="">
+  <h1>Tidak ada koneksi internet</h1>
+  <p>Nota, stok, dan pembayaran disimpan langsung ke server, jadi aplikasi perlu internet untuk dipakai.</p>
+  <p class="note">Cek Wi-Fi atau data seluler. Kalau sudah tersambung, tekan Coba lagi.</p>
+  <button type="button" onclick="location.reload()">Coba lagi</button>
+</main>
+<script>window.addEventListener("online",function(){location.reload()})</script>
+</body>
+</html>
